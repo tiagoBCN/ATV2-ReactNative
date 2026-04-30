@@ -9,10 +9,14 @@
     "web": "expo start --web"
   },
   "dependencies": {
+    "axios": "^1.15.2",
     "expo": "~54.0.33",
     "expo-status-bar": "~3.0.9",
+    "hoist-non-react-statics": "^3.3.2",
     "react": "19.1.0",
-    "react-native": "0.81.5"
+    "react-native": "0.81.5",
+    "react-native-paper": "^5.15.1",
+    "react-native-safe-area-context": "~5.6.0"
   },
   "devDependencies": {
     "@types/react": "~19.1.0",
